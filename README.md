@@ -4,8 +4,8 @@
 <p> To visualize the Domain fetures along with exons and introns in a gene, here API and Flask is used to create a dashboard </p> 
 <br>
 <h3> Data fetching using API </h3> 
-<p>The files Domain_features.py and exon_intron.py are python files that use API to fetch data from Ensemble database and save the data in form of CSV files in local folder. </p>
-<p> URL "https://" is used to fetch data for GRCh38 and "" for data belonging to GRCh37. </p>
+<p>The files Domain_features.py and exon_intron.py are python files that use API to fetch data from Ensemble database and save the data in form of CSV files in local folder. Scripts are mentioned in API_Data_curation repository</p>
+<p> URL "https://rest.ensembl.org" is used to fetch data for GRCh38 and "https://grch37.rest.ensembl.org" for data belonging to GRCh37. </p>
 <br>
 <h3> Visualization dashboarcd using Flask </h3>
 <p> Flask is a lightweight, web-based visualization tool was implemented using Flask and Plotly to enable interactive exploration of gene features.</p>
